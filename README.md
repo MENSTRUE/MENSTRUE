@@ -6,9 +6,10 @@
 
 *Turning messy datasets and research papers into software that actually runs.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wafa-bila-syaefurokhman)
-[![Kaggle](https://img.shields.io/badge/Kaggle-1e293b?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/wafabila)
-[![Email](https://img.shields.io/badge/Email-1e293b?style=flat-square&logo=gmail&logoColor=white)](mailto:menstruesalvation@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=e2e8f0)](https://www.linkedin.com/in/wafa-bila-syaefurokhman)
+[![Kaggle](https://img.shields.io/badge/Kaggle-1e293b?style=flat-square&logo=kaggle&logoColor=e2e8f0)](https://www.kaggle.com/wafabila)
+[![Email](https://img.shields.io/badge/Email-1e293b?style=flat-square&logo=gmail&logoColor=e2e8f0)](mailto:menstruesalvation@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=MENSTRUE&label=Views&color=334155&style=flat-square)
 
 </div>
 
@@ -33,9 +34,36 @@ currently_focused_on:
 
 ### 📂 Code & Experiments
 
-Rather than listing everything here, I let the code speak for itself. From research prototypes and computer vision pipelines to full-stack AI apps, you can explore what I've been building directly in my pinned repos or the full list below.
+Rather than listing everything here, I let the code speak for itself. From research pipelines and computer vision experiments to full-stack AI apps, explore what I've been building directly in my pinned repos or the full list below.
 
 👉 **[Browse all repositories →](https://github.com/MENSTRUE?tab=repositories)**
+
+---
+
+### 📊 GitHub Activity & Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MENSTRUE&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e2e8f0&text_color=94a3b8&icon_color=7aa2f7&ring_color=7aa2f7" alt="GitHub stats and total commits" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MENSTRUE&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e2e8f0&text_color=94a3b8" alt="Top programming languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=MENSTRUE&hide_border=true&background=0D1117&stroke=1E293B&ring=7AA2F7&fire=7AA2F7&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=94A3B8&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak" />
+
+<br />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=MENSTRUE&bg_color=0d1117&color=94a3b8&line=7aa2f7&point=e2e8f0&area=true&area_color=1e293b&hide_border=true" alt="GitHub contribution activity graph" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MENSTRUE/MENSTRUE/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MENSTRUE/MENSTRUE/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/MENSTRUE/MENSTRUE/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 ---
 
@@ -72,6 +100,14 @@ flowchart LR
 | **Android** | Kotlin · Java · Android SDK · Jetpack Compose · Firebase |
 | **Backend & Web** | FastAPI · Pydantic · React · TypeScript · Vite |
 | **Agentic AI** | LangChain · LangGraph · LLM Integration · Tool Calling |
+
+<div align="center">
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,kotlin,java,androidstudio,fastapi,react,typescript,git,docker&perline=13" alt="Selected technology icons" />
+
+</div>
 
 ---
 
