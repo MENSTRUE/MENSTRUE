@@ -168,7 +168,14 @@ Rather than maintaining a long project list here, I let the repositories speak f
 <br />
 
 <!--START_SECTION:activity-->
-*Activity feed will populate automatically once `.github/workflows/activity.yml` runs.*
+- `2026-12-18` · Pushed `main` on [MENSTRUE/MENSTRUE](https://github.com/MENSTRUE/MENSTRUE)
+- `2026-12-17` · Pushed `main` on [MENSTRUE/assignment-priority](https://github.com/MENSTRUE/assignment-priority)
+- `2026-12-17` · Created branch `main` in [MENSTRUE/assignment-priority](https://github.com/MENSTRUE/assignment-priority)
+- `2026-12-17` · Pushed `main` on [MENSTRUE/whiteboard-cleaner](https://github.com/MENSTRUE/whiteboard-cleaner)
+- `2026-12-17` · Pushed `main` on [MENSTRUE/study-focus-timer](https://github.com/MENSTRUE/study-focus-timer)
+- `2026-12-17` · Pushed `main` on [MENSTRUE/lecture-topic-classifier](https://github.com/MENSTRUE/lecture-topic-classifier)
+- `2026-12-17` · Created branch `main` in [MENSTRUE/whiteboard-cleaner](https://github.com/MENSTRUE/whiteboard-cleaner)
+- `2026-12-16` · Created branch `main` in [MENSTRUE/attendance-noface](https://github.com/MENSTRUE/attendance-noface)
 <!--END_SECTION:activity-->
 
 </details>
