@@ -168,14 +168,14 @@ Rather than maintaining a long project list here, I let the repositories speak f
 <br />
 
 <!--START_SECTION:activity-->
+- `2026-12-25` · Pushed `main` on [MENSTRUE/expense-category-ai](https://github.com/MENSTRUE/expense-category-ai)
+- `2026-12-25` · Created branch `main` in [MENSTRUE/expense-category-ai](https://github.com/MENSTRUE/expense-category-ai)
 - `2026-12-24` · Created branch `main` in [MENSTRUE/meetingaction-extractor](https://github.com/MENSTRUE/meetingaction-extractor)
 - `2026-12-24` · Pushed `main` on [MENSTRUE/meetingaction-extractor](https://github.com/MENSTRUE/meetingaction-extractor)
 - `2026-12-23` · Pushed `main` on [MENSTRUE/resumejob-matcher](https://github.com/MENSTRUE/resumejob-matcher)
 - `2026-12-21` · Pushed `main` on [MENSTRUE/commitmessage-quality](https://github.com/MENSTRUE/commitmessage-quality)
 - `2026-12-21` · Created branch `main` in [MENSTRUE/resumejob-matcher](https://github.com/MENSTRUE/resumejob-matcher)
 - `2026-12-20` · Pushed `main` on [MENSTRUE/codeissue-classifier](https://github.com/MENSTRUE/codeissue-classifier)
-- `2026-12-19` · Pushed `main` on [MENSTRUE/MENSTRUE](https://github.com/MENSTRUE/MENSTRUE)
-- `2026-12-20` · Created branch `main` in [MENSTRUE/codeissue-classifier](https://github.com/MENSTRUE/codeissue-classifier)
 <!--END_SECTION:activity-->
 
 </details>
