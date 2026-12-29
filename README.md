@@ -168,14 +168,14 @@ Rather than maintaining a long project list here, I let the repositories speak f
 <br />
 
 <!--START_SECTION:activity-->
+- `2026-12-29` · Pushed `main` on [MENSTRUE/complaint-priority](https://github.com/MENSTRUE/complaint-priority)
+- `2026-12-28` · Pushed `main` on [MENSTRUE/saleslead-score](https://github.com/MENSTRUE/saleslead-score)
+- `2026-12-28` · Pushed `main` on [MENSTRUE/paymentdelay-predictor](https://github.com/MENSTRUE/paymentdelay-predictor)
+- `2026-12-28` · Pushed `main` on [MENSTRUE/supplierrisk-score](https://github.com/MENSTRUE/supplierrisk-score)
+- `2026-12-28` · Created branch `main` in [MENSTRUE/paymentdelay-predictor](https://github.com/MENSTRUE/paymentdelay-predictor)
 - `2026-12-27` · Created branch `main` in [MENSTRUE/fraudpattern-sandbox](https://github.com/MENSTRUE/fraudpattern-sandbox)
 - `2026-12-27` · Pushed `main` on [MENSTRUE/fraudpattern-sandbox](https://github.com/MENSTRUE/fraudpattern-sandbox)
 - `2026-12-27` · Pushed `main` on [MENSTRUE/churnrisk-lite](https://github.com/MENSTRUE/churnrisk-lite)
-- `2026-12-27` · Pushed `main` on [MENSTRUE/cashflow-forecast](https://github.com/MENSTRUE/cashflow-forecast)
-- `2026-12-26` · Pushed `main` on [MENSTRUE/invoice-duplicate-finder](https://github.com/MENSTRUE/invoice-duplicate-finder)
-- `2026-12-26` · Created branch `main` in [MENSTRUE/cashflow-forecast](https://github.com/MENSTRUE/cashflow-forecast)
-- `2026-12-25` · Pushed `main` on [MENSTRUE/expense-category-ai](https://github.com/MENSTRUE/expense-category-ai)
-- `2026-12-25` · Created branch `main` in [MENSTRUE/expense-category-ai](https://github.com/MENSTRUE/expense-category-ai)
 <!--END_SECTION:activity-->
 
 </details>
